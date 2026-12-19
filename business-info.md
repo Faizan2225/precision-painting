@@ -1,0 +1,103 @@
+# Precision Painting and Handyman Services LLC — Business Info
+
+## Template
+- Template site: https://precision-painting-w-sjje.bolt.host/ (JS-rendered; study in a browser in Phase 2)
+- Template pages to replicate: home (others to confirm in Phase 2)
+- Colors: same as template, copied exactly
+
+## Business
+- Legal / display name: **Precision Painting and Handyman Services LLC** (decided: matches the Google Business Profile; owner first wrote "Precision Painting and Handyman LLC")
+- Business type (schema.org): HousePainter
+- Tagline / one-liner: "Your Home, Our Precision!" (from the client's business card)
+- Year founded: _not provided_ (owner says 25+ years of experience)
+- Owner / key people: _not provided_
+- License / insurance / certifications: "Licensed & Insured" (business card); license number not provided
+
+## Contact
+- Phone (display): (239) 744-8566 | Phone (E.164): +12397448566
+- Email: _coming soon_ (client said "kal tak dedunga", by tomorrow)
+- Address: _not provided_ (service-area business unless the owner gives one)
+- Hours: _not provided_
+- Google Business Profile (GMB) URL: https://www.google.com/maps/place/Precision+painting+and+handyman+services+LLC/data=!4m2!3m1!1s0x0:0x41b1175e3a35c7af?sa=X&ved=1t:2428&hl=en&ictx=111
+- Social links: _not provided_
+
+## Services
+Each gets its own page.
+
+### Painting (slug: `painting`)
+- General painting (overview / hub service).
+
+### Interior Painting (slug: `interior-painting`)
+
+### Exterior Painting (slug: `exterior-painting`)
+
+### Commercial Painting (slug: `commercial-painting`)
+
+### Fence Painting (slug: `fence-painting`)
+
+### Shed Painting (slug: `shed-painting`)
+
+### Kitchen Painting (slug: `kitchen-painting`)
+
+### Garage Floor Painting (slug: `garage-floor-painting`)
+
+### Railing Painting (slug: `railing-painting`)
+- The owner wrote "railing". Confirmed: this is railing painting.
+
+## Service areas
+All in Southwest Florida (Lee County, plus Naples in Collier County). I fixed the spellings from the owner's list.
+
+| Area | Slug | Owner wrote | Notes |
+|---|---|---|---|
+| Fort Myers, FL | `fort-myers-fl` | fort myers | |
+| Cape Coral, FL | `cape-coral-fl` | cape coral | |
+| Estero, FL | `estero-fl` | estaro | spelling fixed |
+| Cypress Lake, FL | `cypress-lake-fl` | cyprus lake | spelling fixed |
+| Fort Myers Beach, FL | `fort-myers-beach-fl` | fort myers beach | |
+| Cypress Cove, FL | `cypress-cove-fl` | cyprus cove | spelling fixed (Cypress Cove community in Fort Myers) |
+| San Carlos Park, FL | `san-carlos-park-fl` | san carlos park | |
+| Iona, FL | `iona-fl` | iona | |
+| Naples, FL | `naples-fl` | naples | |
+
+## Selling points
+- From the business card: "Quality Work, Reliable Service, Done Right!", Licensed & Insured, Dependable & Professional, Free Estimates, Residential & Commercial, serving the greater Fort Myers / Cape Coral area.
+- Handyman services listed on the card (mentioned on the site, no separate pages): drywall repairs & patching, trim/baseboards/doors, pressure washing, general home repairs.
+### Stats section (verbatim)
+- 25+ Years
+- 700+ Projects Completed
+- 100+ 5-Star Reviews
+- 5 Year Warranty
+
+- Reviews / testimonials: _not provided_ (use real ones from the GMB profile only if the owner approves)
+
+## Pricing section
+- In the template's **black (dark) pricing column**: put **"3 Bedroom"** in the description, with a **starting price of $7,500**.
+- Other pricing columns: _not provided_ (see Open questions)
+
+## Brand assets
+- Logo: updated logo coming from the client. Site uses the template's logo mark until then.
+- Business card: public/images/general/business-card.jpg (came with the template; used as the hero card background, as in the template).
+- Images: 56 client photos received 2026-12-19 (Drive download, iPhone HEIC). 23 usable ones converted to web JPGs (metadata stripped) and sorted into public/images/<service-slug>/: painting, interior-painting, kitchen-painting, exterior-painting, garage-floor-painting, railing-painting. Not used: wall-repair close-ups, pavers/pressure washing, yard clean-up, bathtub. The original zip stays in public/images/ (git-ignored); move it out before deploying.
+
+## Owner instructions (binding)
+- "iski apni pictures lagani hai": use only the client's own photos across the whole website, no stock photos.
+- Showcase the photos throughout the site, including the before/after shots.
+- "prominent business name in hero section": the business name must be prominent in the hero.
+- Use the business name in several places, each linking (backlink) to the Google Business Profile.
+- Add LocalBusiness schema.
+- Stats section: 25+ years / 700+ projects completed / 100+ 5 star reviews / 5 year warranty.
+- Pricing: under the black column, description "3 bedroom", starting price $7500.
+
+## Decisions (Gate 1)
+- Colors: same as template, copied exactly.
+- Business name: Precision Painting and Handyman Services LLC (matches GMB).
+- Railing = railing painting. No handyman service pages: only the 9 listed services.
+- Images: client photos received and placed (see Brand assets); stock photos only where the client has none.
+
+## Open questions
+- **Email address**: coming from the client.
+- **Updated logo**: coming from the client.
+- **Images**: no client photos yet for commercial, fence or shed painting (those pages still use template stock photos). Before/after pairs are not labelled: ask the client which photos are true before/after pairs.
+- **"Cypress Cove"**: confirm this is the right place.
+- **Other pricing columns**: keep the template's other tiers as they are, or does the client have their own prices?
+- Address (or service-area only), hours, license/insurance, year founded, socials.
