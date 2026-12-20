@@ -35,8 +35,8 @@ export interface PricingTier {
 export const PRICING: PricingTier[] = [
   {
     name: "Single Room",
-    price: "Free",
-    unit: "estimate",
+    price: "$640",
+    unit: "starting",
     tagline: "An accent wall, bedroom, office or any one-room refresh.",
     features: [
       "Walls, ceiling & trim options",

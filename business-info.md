@@ -72,7 +72,8 @@ All in Southwest Florida (Lee County, plus Naples in Collier County). I fixed th
 
 ## Pricing section
 - In the template's **black (dark) pricing column**: put **"3 Bedroom"** in the description, with a **starting price of $7,500**.
-- Other pricing columns: _not provided_ (see Open questions)
+- **Single Room** column: starting price **$640** (owner, 2026-12-20; replaced "Free estimate").
+- Commercial column: _not provided_ (see Open questions)
 
 ## Brand assets
 - Logo: updated logo coming from the client. Site uses the template's logo mark until then.
@@ -99,5 +100,5 @@ All in Southwest Florida (Lee County, plus Naples in Collier County). I fixed th
 - **Updated logo**: coming from the client.
 - **Images**: no client photos yet for commercial, fence or shed painting (those pages still use template stock photos). Before/after pairs are not labelled: ask the client which photos are true before/after pairs.
 - **"Cypress Cove"**: confirm this is the right place.
-- **Other pricing columns**: keep the template's other tiers as they are, or does the client have their own prices?
+- **Commercial pricing column**: still shows "Custom quote"; does the client have a price for it?
 - Address (or service-area only), hours, license/insurance, year founded, socials.
