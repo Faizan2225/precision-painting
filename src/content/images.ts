@@ -21,6 +21,8 @@ const pexels = (id: number, w: number, h: number, alt: string): Photo => ({
 export const IMAGES = {
   /** The client's own business card (supplied with the template). */
   businessCard: photo("general/business-card", ""),
+  /** The client's logo, white background removed (source: public/logo.png). */
+  logo: { src: "/images/general/logo.png", alt: "Precision Painting and Handyman Services logo" },
 
   // Whole-home and general painting
   openPlanLiving: photo(

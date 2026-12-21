@@ -1,17 +1,22 @@
+import Image from "next/image";
 import Link from "next/link";
-import { Palette } from "lucide-react";
+import { IMAGES } from "@/content/images";
 
-/** Template logo mark. Swap for the client's updated logo when it arrives. */
+/** The client's badge logo beside the template's "Precision Painting" wordmark. */
 export default function Logo({ dark = false }: { dark?: boolean }) {
   return (
     <Link href="/" className="flex items-center gap-2.5 group w-fit" aria-label="Precision Painting home">
-      <span
-        className={`flex h-10 w-10 items-center justify-center rounded-xl bg-brand-500 text-ink-950 ${
-          dark ? "" : "shadow-soft transition-transform group-hover:scale-110 group-hover:rotate-6"
+      <Image
+        src={IMAGES.logo.src}
+        alt=""
+        width={432}
+        height={480}
+        sizes={dark ? "88px" : "58px"}
+        priority={!dark}
+        className={`w-auto shrink-0 drop-shadow-sm ${
+          dark ? "h-24" : "h-16 transition-transform group-hover:scale-105"
         }`}
-      >
-        <Palette className="h-5 w-5" strokeWidth={2.4} aria-hidden="true" />
-      </span>
+      />
       <span className={`font-display text-xl font-semibold ${dark ? "text-white" : "tracking-tight"}`}>
         Precision <span className={dark ? "text-brand-400" : "text-brand-600"}>Painting</span>
       </span>

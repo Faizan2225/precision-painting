@@ -76,7 +76,7 @@ All in Southwest Florida (Lee County, plus Naples in Collier County). I fixed th
 - Commercial column: _not provided_ (see Open questions)
 
 ## Brand assets
-- Logo: updated logo coming from the client. Site uses the template's logo mark until then.
+- Logo: received 2026-12-22 (public/logo.png, original). Web version with the white background removed: public/images/general/logo.png (header, footer, schema). Favicon: src/app/icon.png and apple-icon.png. Note: the logo also says "Yards, Trees, and Power Washing".
 - Business card: public/images/general/business-card.jpg (came with the template; used as the hero card background, as in the template).
 - Images: 56 client photos received 2026-12-19 (Drive download, iPhone HEIC). 23 usable ones converted to web JPGs (metadata stripped) and sorted into public/images/<service-slug>/: painting, interior-painting, kitchen-painting, exterior-painting, garage-floor-painting, railing-painting. Not used: wall-repair close-ups, pavers/pressure washing, yard clean-up, bathtub. The original zip stays in public/images/ (git-ignored); move it out before deploying.
 
@@ -97,7 +97,6 @@ All in Southwest Florida (Lee County, plus Naples in Collier County). I fixed th
 
 ## Open questions
 - **Email address**: coming from the client.
-- **Updated logo**: coming from the client.
 - **Images**: no client photos yet for commercial, fence or shed painting (those pages still use template stock photos). Before/after pairs are not labelled: ask the client which photos are true before/after pairs.
 - **"Cypress Cove"**: confirm this is the right place.
 - **Commercial pricing column**: still shows "Custom quote"; does the client have a price for it?

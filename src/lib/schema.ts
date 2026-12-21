@@ -23,6 +23,7 @@ export function localBusinessSchema() {
     telephone: BUSINESS.phone.e164,
     ...(BUSINESS.email ? { email: BUSINESS.email } : {}),
     image: abs("/images/general/business-card.jpg"),
+    logo: abs("/images/general/logo.png"),
     hasMap: BUSINESS.gmbUrl,
     sameAs: [BUSINESS.gmbUrl],
     areaServed: AREAS.map(city),
