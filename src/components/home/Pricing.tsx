@@ -36,9 +36,11 @@ export default function Pricing() {
               <h3 className={`font-display text-2xl font-semibold ${tier.popular ? "text-white" : "text-ink-900"}`}>
                 {tier.name}
               </h3>
-              <p className={`mt-2 text-sm leading-relaxed ${tier.popular ? "text-ink-300" : "text-ink-500"}`}>
-                {tier.tagline}
-              </p>
+              {tier.tagline && (
+                <p className={`mt-2 text-sm leading-relaxed ${tier.popular ? "text-ink-300" : "text-ink-500"}`}>
+                  {tier.tagline}
+                </p>
+              )}
               <div className="mt-6 flex items-baseline gap-1.5">
                 <span
                   className={`font-display text-5xl font-bold tracking-tight ${

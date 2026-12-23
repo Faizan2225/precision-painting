@@ -34,10 +34,11 @@ export default function Faq({
           {faqs.map((faq, i) => {
             const isOpen = open === i;
             return (
+              // `reveal` stays on a wrapper whose className never changes: RevealObserver adds
+              // `is-visible` to it, and a re-rendered className would drop that class and hide the item.
+              <div key={faq.question} className="reveal" data-delay={String((i % 4) + 1)}>
               <div
-                key={faq.question}
-                className={`reveal card-surface overflow-hidden transition-shadow duration-300 ${isOpen ? "shadow-lift" : ""}`}
-                data-delay={String((i % 4) + 1)}
+                className={`card-surface overflow-hidden transition-shadow duration-300 ${isOpen ? "shadow-lift" : ""}`}
               >
                 <h3>
                   <button
@@ -76,6 +77,7 @@ export default function Faq({
                     <p className="px-5 sm:px-6 pb-6 text-ink-600 leading-relaxed">{faq.answer}</p>
                   </div>
                 </div>
+              </div>
               </div>
             );
           })}

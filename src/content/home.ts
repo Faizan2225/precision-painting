@@ -23,7 +23,7 @@ export interface PricingTier {
   name: string;
   price: string;
   unit: string;
-  tagline: string;
+  tagline?: string;
   features: string[];
   popular?: boolean;
 }
@@ -47,10 +47,9 @@ export const PRICING: PricingTier[] = [
     ],
   },
   {
-    name: "Whole Home",
+    name: "3 Bedroom home interior",
     price: "$7,500",
     unit: "starting",
-    tagline: "3 Bedroom home",
     features: [
       "All rooms, ceilings & trim",
       "Drywall patching & prep",
@@ -121,13 +120,13 @@ export interface PortfolioItem {
 /** The client's own project photos. Filters match the work they have photos of. */
 export const PORTFOLIO: PortfolioItem[] = [
   { title: "Open-Plan Living Area", category: "Interior", location: "Interior Painting", image: IMAGES.openPlanLiving },
-  { title: "Pool Deck Railings", category: "Exterior", location: "Railing Painting", image: IMAGES.poolDeckRailings },
+  { title: "Pool Deck Railings", category: "Exterior", location: "Fence & Railing Painting", image: IMAGES.poolDeckRailings },
   { title: "Two-Car Garage", category: "Garage", location: "Garage Walls & Floor", image: IMAGES.garageDoorWall },
   { title: "Kitchen & Great Room", category: "Interior", location: "Kitchen Painting", image: IMAGES.kitchenIsland },
   { title: "Stucco Home Exterior", category: "Exterior", location: "Exterior Painting", image: IMAGES.stuccoExterior },
   { title: "Bedroom Repaint", category: "Interior", location: "Interior Painting", image: IMAGES.bedroomTrayCeiling },
   { title: "Garage Floor Coating", category: "Garage", location: "Garage Floor Painting", image: IMAGES.garageBlockWalls },
-  { title: "Waterfront Lanai Railings", category: "Exterior", location: "Railing Painting", image: IMAGES.lanaiRailings },
+  { title: "Waterfront Lanai Railings", category: "Exterior", location: "Fence & Railing Painting", image: IMAGES.lanaiRailings },
   { title: "Closets & Trim", category: "Interior", location: "Interior Painting", image: IMAGES.hallwayCloset },
 ];
 

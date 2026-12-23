@@ -64,7 +64,7 @@ export default function PageHero({
             {eyebrow}
           </span>
           <h1
-            className="reveal mt-4 font-display text-[2.4rem] sm:text-5xl lg:text-[3.4rem] font-semibold leading-[1.06] tracking-tight"
+            className="reveal mt-4 font-logo text-[2rem] sm:text-[2.6rem] lg:text-[3rem] font-black leading-[1.1]"
             data-delay="1"
           >
             {title}

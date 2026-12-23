@@ -44,7 +44,7 @@ export default function Hero() {
             </div>
 
             <h1
-              className="reveal mt-6 font-display text-[2.6rem] sm:text-6xl lg:text-[4.1rem] font-semibold leading-[1.04] tracking-tight"
+              className="reveal mt-6 font-logo text-[2.05rem] sm:text-5xl lg:text-[3.35rem] font-black leading-[1.08]"
               data-delay="1"
             >
               <BusinessName className="hover:no-underline">

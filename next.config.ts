@@ -6,6 +6,14 @@ const nextConfig: NextConfig = {
   images: {
     remotePatterns: [{ protocol: "https", hostname: "images.pexels.com" }],
   },
+  // Fence Painting and Railing Painting were merged into one service page.
+  async redirects() {
+    return ["fence-painting", "railing-painting"].map((slug) => ({
+      source: `/services/${slug}`,
+      destination: "/services/fence-railing-painting",
+      permanent: true,
+    }));
+  },
   turbopack: {
     rules: {
       "*.css": {

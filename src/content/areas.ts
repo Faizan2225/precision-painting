@@ -49,7 +49,7 @@ export const AREAS: Area[] = [
       "Waterfront living means more moisture and salt in the air, which is tough on paint and metal. We pressure wash, treat rust on railings and fences, seal cracks in stucco and use coatings suited to the conditions.",
       "Inside, we handle full repaints, accent walls, kitchens and trim, and our handyman services cover the small repairs you've been putting off.",
     ],
-    focusServices: ["exterior-painting", "railing-painting", "fence-painting"],
+    focusServices: ["exterior-painting", "fence-railing-painting", "interior-painting"],
     faqs: [
       {
         question: "Can you paint railings on my lanai or dock area?",
@@ -121,7 +121,7 @@ export const AREAS: Area[] = [
       "Metal railings, stair rails and exterior trim take the worst of the coastal weather. We remove rust, prime properly and repaint so they look clean and stay protected longer.",
       "Rental owners and beach businesses can count on us for repaints and handyman repairs that keep properties ready for guests and customers.",
     ],
-    focusServices: ["exterior-painting", "railing-painting", "commercial-painting"],
+    focusServices: ["exterior-painting", "fence-railing-painting", "commercial-painting"],
     faqs: [
       {
         question: "Do you paint vacation rentals on the beach?",
@@ -145,7 +145,7 @@ export const AREAS: Area[] = [
       "We protect floors and furniture, keep the work area tidy and explain exactly what will happen each day, so you always know what to expect.",
       "Kitchen refreshes, accent walls, railing touch-ups and small repairs are all common projects, and you'll deal with the same crew from estimate to final walkthrough.",
     ],
-    focusServices: ["interior-painting", "kitchen-painting", "railing-painting"],
+    focusServices: ["interior-painting", "kitchen-painting", "fence-railing-painting"],
     faqs: [
       {
         question: "Do you take on small jobs?",
@@ -169,7 +169,7 @@ export const AREAS: Area[] = [
       "Larger lots often mean more fence, more shed and more house to keep up. We handle all of it in one visit when you want, with prep matched to each surface: wood, stucco, metal or concrete.",
       "Every job comes with a clear quote up front and our 5-year warranty.",
     ],
-    focusServices: ["exterior-painting", "fence-painting", "garage-floor-painting"],
+    focusServices: ["exterior-painting", "fence-railing-painting", "garage-floor-painting"],
     faqs: [
       {
         question: "Can you paint my house, fence and shed together?",
@@ -193,7 +193,7 @@ export const AREAS: Area[] = [
       "We wash, repair and prime exteriors before painting, and give railings, doors and trim extra attention because they wear first in coastal air.",
       "Inside, we repaint rooms, kitchens and trim with tidy, careful work and handle small repairs as part of the same job.",
     ],
-    focusServices: ["exterior-painting", "railing-painting", "interior-painting"],
+    focusServices: ["exterior-painting", "fence-railing-painting", "interior-painting"],
     faqs: [
       {
         question: "Do you serve Iona and nearby areas?",

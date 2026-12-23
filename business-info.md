@@ -15,7 +15,7 @@
 
 ## Contact
 - Phone (display): (239) 744-8566 | Phone (E.164): +12397448566
-- Email: _coming soon_ (client said "kal tak dedunga", by tomorrow)
+- Email: Precisionpaintingfmb@gmail.com (received 2026-12-23; shown lowercase on the site, also the inbox for website forms)
 - Address: _not provided_ (service-area business unless the owner gives one)
 - Hours: _not provided_
 - Google Business Profile (GMB) URL: https://www.google.com/maps/place/Precision+painting+and+handyman+services+LLC/data=!4m2!3m1!1s0x0:0x41b1175e3a35c7af?sa=X&ved=1t:2428&hl=en&ictx=111
@@ -33,16 +33,14 @@ Each gets its own page.
 
 ### Commercial Painting (slug: `commercial-painting`)
 
-### Fence Painting (slug: `fence-painting`)
+### Fence & Railing Painting (slug: `fence-railing-painting`)
+- Fence Painting and Railing Painting merged into one page on 2026-12-24 (owner request). Old URLs /services/fence-painting and /services/railing-painting redirect here. Uses the client's pool-deck railing photos.
 
 ### Shed Painting (slug: `shed-painting`)
 
 ### Kitchen Painting (slug: `kitchen-painting`)
 
 ### Garage Floor Painting (slug: `garage-floor-painting`)
-
-### Railing Painting (slug: `railing-painting`)
-- The owner wrote "railing". Confirmed: this is railing painting.
 
 ## Service areas
 All in Southwest Florida (Lee County, plus Naples in Collier County). I fixed the spellings from the owner's list.
@@ -92,12 +90,12 @@ All in Southwest Florida (Lee County, plus Naples in Collier County). I fixed th
 ## Decisions (Gate 1)
 - Colors: same as template, copied exactly.
 - Business name: Precision Painting and Handyman Services LLC (matches GMB).
-- Railing = railing painting. No handyman service pages: only the 9 listed services.
+- Railing = railing painting. No handyman service pages: 8 services (fence and railing merged 2026-12-24).
 - Images: client photos received and placed (see Brand assets); stock photos only where the client has none.
 
 ## Open questions
-- **Email address**: coming from the client.
-- **Images**: no client photos yet for commercial, fence or shed painting (those pages still use template stock photos). Before/after pairs are not labelled: ask the client which photos are true before/after pairs.
+- **Form inbox activation**: the first website form submission sends a one-time FormSubmit activation email to precisionpaintingfmb@gmail.com; the client must click it before forms are delivered.
+- **Images**: no client photos yet for commercial or shed painting (stock photos; shed uses a Pexels photo of a painted wooden shed). Before/after pairs are not labelled: ask the client which photos are true before/after pairs.
 - **"Cypress Cove"**: confirm this is the right place.
 - **Commercial pricing column**: still shows "Custom quote"; does the client have a price for it?
 - Address (or service-area only), hours, license/insurance, year founded, socials.

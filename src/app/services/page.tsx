@@ -13,7 +13,7 @@ import { breadcrumbSchema } from "@/lib/schema";
 export const metadata: Metadata = {
   title: "Painting Services in Fort Myers & Cape Coral, FL",
   description:
-    "Interior, exterior, commercial, fence, shed, kitchen, garage floor and railing painting across Fort Myers, Cape Coral and Southwest Florida. Free estimates.",
+    "Interior, exterior, commercial, fence & railing, shed, kitchen and garage floor painting across Fort Myers, Cape Coral and Southwest Florida. Free estimates.",
   alternates: { canonical: "/services" },
 };
 

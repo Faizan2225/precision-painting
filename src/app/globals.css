@@ -7,6 +7,8 @@
 @theme {
   --font-sans: var(--font-jakarta), system-ui, sans-serif;
   --font-display: var(--font-fraunces), Georgia, serif;
+  /* Matches the client logo lettering: brand name and hero heading. */
+  --font-logo: var(--font-cinzel), Georgia, serif;
 
   --color-ink-50: #f6f6f4;
   --color-ink-100: #e9e8e3;
@@ -81,7 +83,12 @@
 
 @layer base {
   :root {
-    --header-h: 72px;
+    --header-h: 100px;
+  }
+  @media (width >= 64rem) {
+    :root {
+      --header-h: 132px;
+    }
   }
   *,
   ::before,

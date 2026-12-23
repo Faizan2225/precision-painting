@@ -13,8 +13,8 @@ export const BUSINESS = {
     display: "(239) 744-8566",
     e164: "+12397448566",
   },
-  /** Pending from the client. Leave empty until it arrives; the UI hides email spots. */
-  email: "" as string,
+  /** Shown on the site and used as the inbox for website forms (FormSubmit). */
+  email: "precisionpaintingfmb@gmail.com" as string,
   gmbUrl:
     "https://www.google.com/maps/place/Precision+painting+and+handyman+services+LLC/data=!4m2!3m1!1s0x0:0x41b1175e3a35c7af?sa=X&ved=1t:2428&hl=en&ictx=111",
   regionLabel: "Fort Myers, Cape Coral & Southwest Florida",

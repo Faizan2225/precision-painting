@@ -2,9 +2,8 @@
  * Every image the site uses, in one place, each with its alt text.
  *
  * Client photos live in public/images/<service-slug>/ (sorted from the client's
- * Drive download). The client has no photos yet for commercial, fence or shed
- * painting: those three still use the template's stock photos (STOCK below)
- * until the client sends some.
+ * Drive download). The client has no photos yet for commercial or shed painting:
+ * those use stock photos (STOCK below) until the client sends some.
  */
 export interface Photo {
   src: string;
@@ -115,6 +114,10 @@ export const IMAGES = {
     "railing-painting/railing-corner-detail",
     "Close-up of a white aluminum railing corner on a pool deck",
   ),
+  railingPoolSide: photo(
+    "railing-painting/railing-pool-side",
+    "White aluminum railing beside a pool and tiled pool deck",
+  ),
   railingMasked: photo(
     "railing-painting/railing-masked-for-painting",
     "Pool-deck railing masked off with paper and drop cloths for painting",
@@ -122,6 +125,5 @@ export const IMAGES = {
 
   // STOCK: template photos for services the client has no photos of yet.
   stockCommercial: pexels(7534234, 800, 600, "Commercial office interior with freshly painted walls"),
-  stockFence: pexels(40496801, 800, 600, "Freshly painted fence in front of a home"),
-  stockShed: pexels(12243107, 800, 600, "Painted backyard structure with fresh exterior coating"),
+  stockShed: pexels(11643226, 1200, 900, "Red painted wooden shed with white trim and a yellow door"),
 } as const satisfies Record<string, Photo>;
